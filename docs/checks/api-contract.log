@@ -1,0 +1,22 @@
+============================= test session starts =============================
+collecting ... collected 11 items
+
+tests/test_api.py::test_named_query_catalogue_is_exposed PASSED          [  9%]
+tests/test_api.py::test_a_sql_payload_in_scan_is_rejected_with_422 PASSED [ 18%]
+tests/test_api.py::test_a_sql_where_key_is_rejected_with_422 PASSED      [ 27%]
+tests/test_api.py::test_an_unregistered_query_name_is_rejected_with_422 PASSED [ 36%]
+tests/test_api.py::test_a_declared_but_wrong_typed_parameter_is_rejected_with_422 PASSED [ 45%]
+tests/test_api.py::test_a_valid_template_is_created_and_normalised PASSED [ 54%]
+tests/test_api.py::test_dry_run_returns_the_plan_and_creates_no_instance PASSED [ 63%]
+tests/test_api.py::test_dry_run_reports_deduped_objects_with_their_last_trigger PASSED [ 72%]
+tests/test_api.py::test_tick_endpoint_runs_the_due_template PASSED       [ 81%]
+tests/test_api.py::test_patching_a_template_with_sql_is_rejected_and_the_old_config_survives PASSED [ 90%]
+tests/test_api.py::test_unknown_template_is_404 PASSED                   [100%]
+
+============================== warnings summary ===============================
+C:\Users\Administrator\.venvs\hf-bgm\Lib\site-packages\starlette\testclient.py:40
+  C:\Users\Administrator\.venvs\hf-bgm\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 11 passed, 1 warning in 10.41s ========================

@@ -1,0 +1,10 @@
+============================= test session starts =============================
+collecting ... collected 5 items
+
+tests/test_ac1_frozen_time.py::test_nothing_runs_before_the_cron_instant PASSED [ 20%]
+tests/test_ac1_frozen_time.py::test_at_the_cron_instant_every_eligible_object_gets_exactly_one_instance PASSED [ 40%]
+tests/test_ac1_frozen_time.py::test_a_second_tick_at_the_same_instant_is_a_no_op PASSED [ 60%]
+tests/test_ac1_frozen_time.py::test_the_next_day_adds_no_duplicate_inside_the_dedupe_window PASSED [ 80%]
+tests/test_ac1_frozen_time.py::test_a_paused_template_is_not_due PASSED  [100%]
+
+============================== 5 passed in 8.92s ==============================

@@ -1,0 +1,5 @@
+checked_at 2026-12-05T05:04:42Z
+python 3.11.9
+platform Windows-10-10.0.26300-SP0
+postgres PostgreSQL 16.16
+database postgresql+psycopg://<credentials>@127.0.0.1:15433/dazi_test16

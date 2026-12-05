@@ -1,0 +1,10 @@
+============================= test session starts =============================
+collecting ... collected 5 items
+
+tests/test_ac3_dry_run.py::test_dry_run_lists_candidates_and_creates_nothing PASSED [ 20%]
+tests/test_ac3_dry_run.py::test_the_dry_run_set_equals_the_set_the_real_run_creates PASSED [ 40%]
+tests/test_ac3_dry_run.py::test_the_dry_run_set_equals_a_run_whose_window_already_suppresses_objects PASSED [ 60%]
+tests/test_ac3_dry_run.py::test_dry_run_matches_a_run_that_sees_a_shifted_window PASSED [ 80%]
+tests/test_ac3_dry_run.py::test_dry_run_reports_the_normalised_schedule_and_query PASSED [100%]
+
+============================== 5 passed in 9.48s ==============================

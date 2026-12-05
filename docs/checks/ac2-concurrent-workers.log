@@ -1,0 +1,10 @@
+============================= test session starts =============================
+collecting ... collected 5 items
+
+tests/test_ac2_concurrent_workers.py::test_two_sessions_racing_the_same_batch_create_the_instances_once PASSED [ 20%]
+tests/test_ac2_concurrent_workers.py::test_the_lease_row_is_visible_to_the_second_session_immediately PASSED [ 40%]
+tests/test_ac2_concurrent_workers.py::test_an_expired_lease_can_be_taken_over_and_the_batch_still_runs_once PASSED [ 60%]
+tests/test_ac2_concurrent_workers.py::test_a_run_row_blocks_a_replay_even_after_the_lease_expires PASSED [ 80%]
+tests/test_ac2_concurrent_workers.py::test_many_sessions_racing_still_produce_one_batch[3] PASSED [100%]
+
+============================= 5 passed in 11.13s ==============================

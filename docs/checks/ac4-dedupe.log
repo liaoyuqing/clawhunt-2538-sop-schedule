@@ -1,0 +1,12 @@
+============================= test session starts =============================
+collecting ... collected 7 items
+
+tests/test_ac4_dedupe.py::test_second_run_inside_the_window_creates_nothing PASSED [ 14%]
+tests/test_ac4_dedupe.py::test_a_run_outside_the_window_triggers_again PASSED [ 28%]
+tests/test_ac4_dedupe.py::test_the_window_is_measured_per_template PASSED [ 42%]
+tests/test_ac4_dedupe.py::test_a_zero_window_means_no_suppression PASSED [ 57%]
+tests/test_ac4_dedupe.py::test_deleting_a_soft_deleted_instance_does_not_reopen_the_window PASSED [ 71%]
+tests/test_ac4_dedupe.py::test_dedupe_applies_to_objects_that_are_still_eligible PASSED [ 85%]
+tests/test_ac4_dedupe.py::test_window_boundary_is_inclusive_on_the_start_side PASSED [100%]
+
+============================= 7 passed in 25.04s ==============================
