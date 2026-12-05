@@ -68,6 +68,15 @@ tick 接口由外部定时器驱动（S2-INFRA 的 cron job 或 celery beat 每 
     python -m pytest -q
 
 测试会为本次会话建一个 sop_test_<随机后缀> 的 schema，跑完 DROP，不动库里已有对象。原始输出见 docs/checks/pytest.log。
+### 跨平台命令
+
+本次实测环境是 Windows PowerShell；macOS / Linux 只有两行写法不同，其余命令一致，代码里没有平台分支：
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+    export SOP_TEST_DATABASE_URL="postgresql+psycopg://USER:PASSWORD@HOST:PORT/DBNAME"
+    python -m pytest -q
+
 
 ## 目录结构
 
