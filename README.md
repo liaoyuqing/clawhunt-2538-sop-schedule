@@ -13,7 +13,7 @@ SOP 工作台的调度内核。模板存一份 trigger_config，调度器按 cro
 | 仓库 | https://github.com/liaoyuqing/clawhunt-2538-sop-schedule |
 | 分支 | main |
 | 交付内容提交 | 6c5fee3aca98fb355f822d7503f023e64e681bc8（包含本仓库全部源码、迁移、测试与 docs/checks 证据） |
-| 匿名可读性 | https://codeload.github.com/liaoyuqing/clawhunt-2538-sop-schedule/tar.gz/refs/heads/main 与 raw.githubusercontent.com 上的 README.md 均实测 200 |
+| 匿名可读性 | https://codeload.github.com/liaoyuqing/clawhunt-2538-sop-schedule/tar.gz/refs/heads/main 实测 200（多次复测）；raw.githubusercontent.com 的同名 README 亦取到正文，本机到该域名的连通性偶有抖动，核对内容时以 codeload 的 tar.gz 为准 |
 
 交付内容提交之后的补推只同步本节记录的仓库信息，代码、迁移、测试与证据文件内容不变；核对代码时以「交付内容提交」这一行为准。
 
